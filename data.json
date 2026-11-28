@@ -1,7 +1,7 @@
 {
   "game": "今彩539",
-  "updated": "2026-11-28T05:51:30+08:00",
-  "count": 943,
+  "updated": "2026-11-29T04:47:59+08:00",
+  "count": 944,
   "window": 20,
   "draws": [
     {
@@ -10376,6 +10376,17 @@
         35,
         39
       ]
+    },
+    {
+      "date": "2026-11-28",
+      "period": "115000288",
+      "n": [
+        4,
+        12,
+        17,
+        28,
+        34
+      ]
     }
   ],
   "live_log": [
@@ -18241,11 +18252,66 @@
         21,
         32
       ],
+      "hits": 0,
+      "grade_date": "2026-11-28"
+    },
+    {
+      "base_date": "2026-11-27",
+      "method": "cold",
+      "picks": [
+        16,
+        25,
+        31
+      ],
+      "hits": 0,
+      "grade_date": "2026-11-28"
+    },
+    {
+      "base_date": "2026-11-27",
+      "method": "balanced",
+      "picks": [
+        11,
+        25,
+        31
+      ],
+      "hits": 0,
+      "grade_date": "2026-11-28"
+    },
+    {
+      "base_date": "2026-11-27",
+      "method": "markov",
+      "picks": [
+        6,
+        27,
+        28
+      ],
+      "hits": 1,
+      "grade_date": "2026-11-28"
+    },
+    {
+      "base_date": "2026-11-27",
+      "method": "random",
+      "picks": [
+        10,
+        28,
+        30
+      ],
+      "hits": 1,
+      "grade_date": "2026-11-28"
+    },
+    {
+      "base_date": "2026-11-28",
+      "method": "hot",
+      "picks": [
+        21,
+        32,
+        34
+      ],
       "hits": null,
       "grade_date": null
     },
     {
-      "base_date": "2026-11-27",
+      "base_date": "2026-11-28",
       "method": "cold",
       "picks": [
         16,
@@ -18256,7 +18322,7 @@
       "grade_date": null
     },
     {
-      "base_date": "2026-11-27",
+      "base_date": "2026-11-28",
       "method": "balanced",
       "picks": [
         11,
@@ -18267,23 +18333,23 @@
       "grade_date": null
     },
     {
-      "base_date": "2026-11-27",
+      "base_date": "2026-11-28",
       "method": "markov",
       "picks": [
-        6,
-        27,
-        28
+        8,
+        35,
+        36
       ],
       "hits": null,
       "grade_date": null
     },
     {
-      "base_date": "2026-11-27",
+      "base_date": "2026-11-28",
       "method": "random",
       "picks": [
         10,
-        28,
-        30
+        17,
+        27
       ],
       "hits": null,
       "grade_date": null
